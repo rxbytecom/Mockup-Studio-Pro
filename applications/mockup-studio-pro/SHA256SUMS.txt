@@ -1,0 +1,2 @@
+364f6ebafb2585a33133a60edd4e37835507fa0545537e0885ae219c87761144  MockupStudioPro-Setup-1.0.0.exe
+4539c7057aaa7c3d6d9faadb737712ed694fbcca25c672cb231d440785c92379  MockupStudioPro-Portable-1.0.0.exe

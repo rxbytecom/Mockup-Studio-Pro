@@ -1,0 +1,15 @@
+# Changelog
+
+All notable changes to this repository and the applications it distributes are recorded here.
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Application versions follow [Semantic Versioning](https://semver.org/).
+
+## [Unreleased]
+
+Nothing yet.
+
+## 2026-12-03
+
+### Added
+- Repository created with a distribution structure: `applications/`, `docs/`, `releases/`.
+- **Mockup Studio Pro 1.0.0**: documentation, version information and SHA-256 checksums, plus the GitHub Release `mockup-studio-pro-v1.0.0` with the installer and portable executables.
+- Installation guide, application guide and troubleshooting guide.

@@ -1,0 +1,96 @@
+# ------------------------------------------------------------------
+# This repository holds documentation only.
+# Compiled applications are attached to GitHub Releases, never committed.
+# ------------------------------------------------------------------
+
+# Binaries and installers (published as release assets)
+*.exe
+*.msi
+*.msix
+*.appx
+*.dll
+*.blockmap
+*.asar
+*.zip
+*.rar
+*.7z
+
+# Source code and project files: never distributed
+*.cs
+*.vb
+*.fs
+*.cpp
+*.c
+*.h
+*.hpp
+*.py
+*.js
+*.mjs
+*.cjs
+*.ts
+*.tsx
+*.jsx
+*.php
+*.java
+*.kt
+*.go
+*.rs
+*.dart
+*.sln
+*.csproj
+*.vbproj
+*.vcxproj
+*.props
+*.targets
+package.json
+package-lock.json
+tsconfig*.json
+*.map
+
+# Debug symbols and build output
+*.pdb
+*.ilk
+*.obj
+bin/
+obj/
+build/
+dist/
+dist-electron/
+node_modules/
+win-unpacked/
+release/
+release-*/
+
+# Secrets, keys and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.cer
+*.crt
+*.snk
+*.msplic
+*.lic
+license.dat
+license-keys/
+secrets/
+*credentials*
+
+# Licensing tools: never distributed
+*activator*
+*Activator*
+*license-key*
+*keygen*
+
+# IDE and OS files
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+Thumbs.db
+desktop.ini
+.DS_Store
