@@ -9,6 +9,9 @@ Nothing yet.
 
 ## 2026-12-03
 
+### Changed
+- Repository renamed from `my-applications` to `Mockup-Studio-Pro`. The README title, description and links now use the new name. Old links redirect automatically.
+
 ### Added
 - Repository created with a distribution structure: `applications/`, `docs/`, `releases/`.
 - **Mockup Studio Pro 1.0.0**: documentation, version information and SHA-256 checksums, plus the GitHub Release `mockup-studio-pro-v1.0.0` with the installer and portable executables.

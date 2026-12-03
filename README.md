@@ -2,25 +2,30 @@
   <img src="applications/mockup-studio-pro/assets/icon.png" alt="Mockup Studio Pro" width="96" height="96">
 </p>
 
-<h1 align="center">My Applications</h1>
+<h1 align="center">Mockup Studio Pro</h1>
 
 <p align="center">
-  Official distribution point for Windows desktop applications by <strong>Raymart Hernandez</strong> · <a href="https://www.rxbyte.com">www.rxbyte.com</a>
+  Professional 2D and 3D apparel mockup and garment design studio for Windows<br>
+  by <strong>Raymart Hernandez</strong> · <a href="https://www.rxbyte.com">www.rxbyte.com</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rxbytecom/Mockup-Studio-Pro/releases/latest"><strong>⬇ Download the latest version</strong></a>
 </p>
 
 ---
 
 ## About this repository
 
-This repository distributes **compiled, ready-to-run Windows applications**. It contains documentation, version information and checksums. The application files themselves (installers and portable executables) are published as **[GitHub Releases](https://github.com/rxbytecom/my-applications/releases)**.
+This is the official download page for **Mockup Studio Pro**. It contains documentation, version information and checksums. The application files themselves (installer and portable executable) are published as **[GitHub Releases](https://github.com/rxbytecom/Mockup-Studio-Pro/releases)**.
 
-The repository holds no source code. Each application has its own folder under [`applications/`](applications/) and its own release series.
+The repository holds no source code. Detailed documentation for the application is in [`applications/mockup-studio-pro/`](applications/mockup-studio-pro/).
 
-## Application directory
+## Application overview
 
 | Application | Description | Latest version | Status | Download |
 | --- | --- | --- | --- | --- |
-| **[Mockup Studio Pro](applications/mockup-studio-pro/)** | 2D and 3D apparel mockup and garment design studio for Windows, fully offline | **1.0.0** | ✅ Released | [Release `mockup-studio-pro-v1.0.0`](https://github.com/rxbytecom/my-applications/releases/tag/mockup-studio-pro-v1.0.0) |
+| **[Mockup Studio Pro](applications/mockup-studio-pro/)** | 2D and 3D apparel mockup and garment design studio for Windows, fully offline | **1.0.0** | ✅ Released | [Release `mockup-studio-pro-v1.0.0`](https://github.com/rxbytecom/Mockup-Studio-Pro/releases/tag/mockup-studio-pro-v1.0.0) |
 
 ### Mockup Studio Pro, version 1.0.0
 
@@ -65,7 +70,7 @@ Full details: [applications/mockup-studio-pro/README.md](applications/mockup-stu
 
 ### Installation
 
-1. Open the [Releases](https://github.com/rxbytecom/my-applications/releases) page and choose the release for the application.
+1. Open the [Releases](https://github.com/rxbytecom/Mockup-Studio-Pro/releases) page and choose the release for the application.
 2. Under **Assets**, download the installer (`…-Setup-….exe`) or the portable build (`…-Portable-….exe`).
 3. Optional: check the file against the SHA-256 checksum published in the release notes and in the application folder.
 4. Run the file. The builds are **not code-signed**, so Windows SmartScreen may show *"Windows protected your PC"*. Select **More info → Run anyway**.
@@ -83,7 +88,7 @@ See [docs/troubleshooting.md](docs/troubleshooting.md).
 ## Repository structure
 
 ```text
-my-applications/
+Mockup-Studio-Pro/
 ├── README.md                       This file
 ├── CHANGELOG.md                    Changes to this repository and its applications
 ├── applications/
