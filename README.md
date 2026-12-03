@@ -12,7 +12,7 @@
 
 ## About this repository
 
-This repository distributes **compiled, ready-to-run Windows applications**. It contains documentation, version information and checksums. The application files themselves (installers and portable executables) are published as **[GitHub Releases](../../releases)**.
+This repository distributes **compiled, ready-to-run Windows applications**. It contains documentation, version information and checksums. The application files themselves (installers and portable executables) are published as **[GitHub Releases](https://github.com/rxbytecom/my-applications/releases)**.
 
 The repository holds no source code. Each application has its own folder under [`applications/`](applications/) and its own release series.
 
@@ -20,7 +20,7 @@ The repository holds no source code. Each application has its own folder under [
 
 | Application | Description | Latest version | Status | Download |
 | --- | --- | --- | --- | --- |
-| **[Mockup Studio Pro](applications/mockup-studio-pro/)** | 2D and 3D apparel mockup and garment design studio for Windows, fully offline | **1.0.0** | ✅ Released | [Release `mockup-studio-pro-v1.0.0`](../../releases/tag/mockup-studio-pro-v1.0.0) |
+| **[Mockup Studio Pro](applications/mockup-studio-pro/)** | 2D and 3D apparel mockup and garment design studio for Windows, fully offline | **1.0.0** | ✅ Released | [Release `mockup-studio-pro-v1.0.0`](https://github.com/rxbytecom/my-applications/releases/tag/mockup-studio-pro-v1.0.0) |
 
 ### Mockup Studio Pro, version 1.0.0
 
@@ -65,7 +65,7 @@ Full details: [applications/mockup-studio-pro/README.md](applications/mockup-stu
 
 ### Installation
 
-1. Open the [Releases](../../releases) page and choose the release for the application.
+1. Open the [Releases](https://github.com/rxbytecom/my-applications/releases) page and choose the release for the application.
 2. Under **Assets**, download the installer (`…-Setup-….exe`) or the portable build (`…-Portable-….exe`).
 3. Optional: check the file against the SHA-256 checksum published in the release notes and in the application folder.
 4. Run the file. The builds are **not code-signed**, so Windows SmartScreen may show *"Windows protected your PC"*. Select **More info → Run anyway**.

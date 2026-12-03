@@ -7,7 +7,7 @@
 | **Current version** | 1.0.0 |
 | **Developer** | Raymart Hernandez |
 | **Platform** | Windows, 64-bit (x64) |
-| **Download** | [Release `mockup-studio-pro-v1.0.0`](../../../../releases/tag/mockup-studio-pro-v1.0.0) |
+| **Download** | [Release `mockup-studio-pro-v1.0.0`](https://github.com/rxbytecom/my-applications/releases/tag/mockup-studio-pro-v1.0.0) |
 | **Status** | ✅ Released |
 
 ## Overview
@@ -90,7 +90,7 @@ To activate, open **Help → Licence and activation…** and follow the steps. P
 
 ### Installer (recommended)
 
-1. Download `MockupStudioPro-Setup-1.0.0.exe` from the [release](../../../../releases/tag/mockup-studio-pro-v1.0.0).
+1. Download `MockupStudioPro-Setup-1.0.0.exe` from the [release](https://github.com/rxbytecom/my-applications/releases/tag/mockup-studio-pro-v1.0.0).
 2. Optional: check its SHA-256 checksum against [SHA256SUMS.txt](SHA256SUMS.txt).
 3. Run it. If SmartScreen appears, select **More info → Run anyway** (the build is not code-signed).
 4. Choose the installation folder and finish the wizard.
