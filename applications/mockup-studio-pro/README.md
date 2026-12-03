@@ -121,9 +121,15 @@ All panels on one sheet with labels, sizes, cut and sewing lines, and registrati
 
 ### AI Mockup-to-Print reconstruction
 
-Turn a customer's mockup or photo back into print-ready artwork. Select an area, then **Restore**, **Rebuild** or **AI redraw** it, and compare Before and After with the slider.
+Turn a customer's mockup or photo back into print-ready artwork. Upload the mockup, and the app finds the garment and extracts the front and back designs at full print size. Then select any area and **Restore**, **Rebuild** or **AI redraw** it, and download the result, convert it to vector, or send it to the 3D mockup.
 
-![AI reconstruction before and after](screenshots/feature-ai-reconstruction.jpg)
+**Before:** the customer's front-and-back mockup is uploaded and analysed.
+
+![Before: customer mockup being analysed](screenshots/feature-ai-reconstruction-before.jpg)
+
+**After:** the back design, extracted as clean, print-ready artwork (69 × 85 cm).
+
+![After: print-ready design extracted](screenshots/feature-ai-reconstruction-after.jpg)
 
 ### Export everything in one place
 
