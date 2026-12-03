@@ -15,7 +15,7 @@ Releases for every application in this repository, newest first. Each applicatio
 First public release of Mockup Studio Pro, a 2D and 3D apparel mockup and garment design studio that works fully offline.
 
 ### Highlights
-- 32 garment templates, custom garments, pockets and neck labels
+- 23 garment templates, custom garments, pockets and neck labels
 - 2D editor and real-time 3D preview that share one renderer
 - Offline AI tools: background removal, upscaling, vectorising, and AI Mockup-to-Print reconstruction
 - Fabrics, print looks, washes, fabric gradients and scene lighting

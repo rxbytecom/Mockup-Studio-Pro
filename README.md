@@ -11,6 +11,14 @@
 
 <p align="center">
   <a href="https://github.com/rxbytecom/Mockup-Studio-Pro/releases/latest"><strong>⬇ Download the latest version</strong></a>
+  &nbsp;·&nbsp;
+  <a href="docs/tutorial.md"><strong>📖 Tutorial</strong></a>
+  &nbsp;·&nbsp;
+  <a href="applications/mockup-studio-pro/README.md#feature-gallery"><strong>🖼 Features</strong></a>
+</p>
+
+<p align="center">
+  <img src="applications/mockup-studio-pro/screenshots/tutorial-03-design-in-3d.jpg" alt="Mockup Studio Pro: designing a streetwear tee in 3D" width="100%">
 </p>
 
 ---
@@ -33,13 +41,33 @@ Design apparel in 2D and 3D: choose a garment, drop in artwork, customise it, in
 
 **Main features**
 
-- 32 garment templates, custom garments, and patch, flap and pen pockets
+- 23 garment templates, custom garments, and patch, flap and pen pockets
 - Artwork import (PNG, JPG, SVG, WEBP, BMP, GIF, PSD, PDF), text, shapes, patterns and effects
 - AI tools that run offline: background removal, upscaling, vectorising, and AI Mockup-to-Print reconstruction
 - 13 procedural fabrics, print looks (DTF, DTG, screen, sublimation, vinyl, embroidery), washes and fabric gradients
 - 3D preview modes, presentations, path-traced catalog renders, photo mockups and 360° MP4 video
 - Print-ready export (PNG, TIFF, PDF, SVG, PSD, DXF) at exact physical sizes, with ICC CMYK colour management
 - Production layout sheets, tech pack PDF, a cutting-pattern audit and a complete design package
+
+### Screenshots
+
+| Realistic 3D garments | 3D and flat pattern views |
+| --- | --- |
+| ![Hoodie in 3D](applications/mockup-studio-pro/screenshots/feature-hoodie.jpg) | ![3D view above the flat layout](applications/mockup-studio-pro/screenshots/tutorial-05-design-areas.jpg) |
+| **Full sublimation** | **Print-ready export** |
+| ![Sublimation jersey](applications/mockup-studio-pro/screenshots/feature-sublimation.jpg) | ![Print-ready export](applications/mockup-studio-pro/screenshots/tutorial-10-print-export.jpg) |
+| **AI Mockup-to-Print** | **Production layout** |
+| ![AI reconstruction](applications/mockup-studio-pro/screenshots/feature-ai-reconstruction.jpg) | ![Production layout](applications/mockup-studio-pro/screenshots/feature-production-layout.jpg) |
+
+**Mockups exported with the app:**
+
+![Exported mockups](applications/mockup-studio-pro/screenshots/mockup-gallery.jpg)
+
+➡ More screenshots: [Feature gallery](applications/mockup-studio-pro/README.md#feature-gallery)
+
+### Getting started
+
+New to Mockup Studio Pro? Follow the **[step-by-step tutorial](docs/tutorial.md)**: choose a garment, add artwork and text, set colours and fabric, and export mockups and print files.
 
 | Download | File | Size |
 | --- | --- | --- |
@@ -96,8 +124,10 @@ Mockup-Studio-Pro/
 │       ├── README.md               Application documentation
 │       ├── version.txt             Current version and build information
 │       ├── SHA256SUMS.txt          Checksums of the released files
-│       └── assets/icon.png         Application icon
+│       ├── assets/icon.png         Application icon
+│       └── screenshots/            Tutorial and feature screenshots
 ├── docs/
+│   ├── tutorial.md                 Step-by-step tutorial with screenshots
 │   ├── installation-guide.md
 │   ├── application-guide.md
 │   └── troubleshooting.md

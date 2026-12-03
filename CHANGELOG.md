@@ -9,6 +9,13 @@ Nothing yet.
 
 ## 2026-12-03
 
+### Added (documentation)
+- Step-by-step tutorial with screenshots (`docs/tutorial.md`).
+- Feature gallery with 20 screenshots of Mockup Studio Pro 1.0.0 (`applications/mockup-studio-pro/screenshots/`).
+
+### Fixed (documentation)
+- Garment count corrected to 23 templates, matching the app.
+
 ### Changed
 - Repository renamed from `my-applications` to `Mockup-Studio-Pro`. The README title, description and links now use the new name. Old links redirect automatically.
 

@@ -9,6 +9,9 @@
 | **Platform** | Windows, 64-bit (x64) |
 | **Download** | [Release `mockup-studio-pro-v1.0.0`](https://github.com/rxbytecom/Mockup-Studio-Pro/releases/tag/mockup-studio-pro-v1.0.0) |
 | **Status** | ✅ Released |
+| **Tutorial** | [Step-by-step tutorial with screenshots](../../docs/tutorial.md) |
+
+![Mockup Studio Pro: designing a streetwear tee in 3D](screenshots/tutorial-03-design-in-3d.jpg)
 
 ## Overview
 
@@ -21,7 +24,7 @@ Every design is built on flat garment panels measured in real units. The 2D edit
 ## Main features
 
 **Garments and design**
-- 32 garment templates in four categories, plus custom garments (adjust measurements or import a JSON definition)
+- 23 garment templates (T-shirts, polos, hoodies, sweatshirts and more), plus custom garments (adjust measurements or import a JSON definition)
 - Patch, flap and pen pockets on the body or sleeves, each one its own printable panel
 - Neck label: woven tag or printed (tagless) label
 - Artwork: PNG, JPG, SVG, WEBP, BMP, GIF, PSD and PDF by drag-and-drop, dialog or clipboard. Move, resize, rotate, flip, crop, erase, group, lock, blend, and wrap across side seams.
@@ -53,6 +56,78 @@ Every design is built on flat garment panels measured in real units. The 2D edit
 - Projects (`.msp3d`) with embedded artwork, autosave, crash recovery, templates and recent projects
 - Asset library with folders, tags, favourites and search. Presets, undo history, customisable shortcuts, dark and light themes.
 - Built-in help (`F1`) and a guided tutorial (**Help → Start tutorial**)
+
+## Feature gallery
+
+All screenshots are from Mockup Studio Pro 1.0.0, using the built-in sample projects.
+
+### Realistic 3D garments
+
+Hoodies, T-shirts, polos and sports jerseys with real fabric, stitching and lighting. Drag to rotate, and pick any camera angle.
+
+| Hoodie | Polo shirt |
+| --- | --- |
+| ![Hoodie design in 3D](screenshots/feature-hoodie.jpg) | ![Polo shirt design in 3D](screenshots/feature-polo.jpg) |
+| **Team jersey** | **Full sublimation** |
+| ![Team jersey with name and number](screenshots/feature-jersey.jpg) | ![All-over sublimation print with camo pattern](screenshots/feature-sublimation.jpg) |
+
+### 3D and flat 2D pattern views
+
+Every design lives on the real pattern pieces. Edit in the 3D view or on the flat layout. Both update together, and the flat pieces are exactly what gets printed.
+
+| Stacked: 3D above 2D | Flat pattern layout |
+| --- | --- |
+| ![3D view stacked above the flat layout](screenshots/tutorial-05-design-areas.jpg) | ![Flat 2D pattern layout of a hoodie](screenshots/feature-flat-layout.jpg) |
+
+### Colours, gradients and fabrics
+
+Solid colours or shoulder-to-hem gradients, a colour per panel, stitching, and 13 fabrics with adjustable material and cloth simulation.
+
+| Colours | Fabric |
+| --- | --- |
+| ![Colors tab](screenshots/tutorial-06-colors.jpg) | ![Fabric tab](screenshots/tutorial-07-fabric.jpg) |
+
+### Garment measurements
+
+Adjust the garment's measurements in the **Garment** tab. Pattern pieces and production files follow.
+
+![Measurements and seams](screenshots/feature-measurements.jpg)
+
+### Mockup export
+
+Realistic images from any angle, up to 8192 px, with a transparent or scene background, plus a 360° spin sequence.
+
+![Mockup export dialog](screenshots/tutorial-09-mockup-export.jpg)
+
+![Exported mockups](screenshots/mockup-gallery.jpg)
+
+### High-quality render
+
+Render the current camera angle at high resolution, and copy it or save it as PNG.
+
+![Render](screenshots/feature-render.jpg)
+
+### Print-ready export with pre-export check
+
+Exact physical sizes in mm, cm or inches at any DPI, with bleed, seam allowance and safe margin. PNG, TIFF, PDF, SVG, PSD and DXF, with CMYK through ICC profiles. The pre-export check flags problems before you print.
+
+![Print-ready export](screenshots/tutorial-10-print-export.jpg)
+
+### Production layout sheet
+
+All panels on one sheet with labels, sizes, cut and sewing lines, and registration marks, ready for the printer.
+
+![Production layout export](screenshots/feature-production-layout.jpg)
+
+### AI Mockup-to-Print reconstruction
+
+Turn a customer's mockup or photo back into print-ready artwork. Select an area, then **Restore**, **Rebuild** or **AI redraw** it, and compare Before and After with the slider.
+
+![AI reconstruction before and after](screenshots/feature-ai-reconstruction.jpg)
+
+### Export everything in one place
+
+![Export options](screenshots/tutorial-08-export-hub.jpg)
 
 ## Editions
 
@@ -111,6 +186,8 @@ The portable build keeps its settings in a `MockupStudioPro-Data` folder beside 
 
 ### Quick start
 
+> 📖 For the full illustrated walkthrough, see the **[tutorial](../../docs/tutorial.md)**.
+
 1. Choose a garment on the welcome screen or in the **Garments** tab.
 2. Drag an image from File Explorer onto the shirt.
 3. Drag it to move it. Use the handles to resize and rotate.
@@ -144,7 +221,7 @@ More: [docs/troubleshooting.md](../../docs/troubleshooting.md)
 
 ## Known limitations
 
-- Garments are generated from measurements. Wrinkles and folds are procedural, not scanned or cloth-simulated.
+- Garments are digital models, not scans of real clothing. Folds and drape are simulated.
 - Panel shapes are verified block patterns, not graded production patterns. Sew a sample before printing a run.
 - Mockup reconstruction is an estimate: hidden areas are left empty or filled in by AI, and those areas are marked.
 - Print effects are visual approximations, not colour-accurate proofs. There is no spot-colour (Pantone) editing.
