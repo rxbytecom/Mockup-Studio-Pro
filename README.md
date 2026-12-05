@@ -65,8 +65,14 @@ Design apparel in 2D and 3D: choose a garment, drop in artwork, customise it, in
 | ![Sublimation jersey](applications/mockup-studio-pro/screenshots/feature-sublimation.jpg) | ![Print-ready export](applications/mockup-studio-pro/screenshots/tutorial-10-print-export.jpg) |
 | **AI Mockup-to-Print** | **Production layout** |
 | ![AI reconstruction](applications/mockup-studio-pro/screenshots/feature-ai-reconstruction.jpg) | ![Production layout](applications/mockup-studio-pro/screenshots/feature-production-layout.jpg) |
-| **Halftone** *(new)* | **Send to 3D colour knockout** *(improved)* |
-| ![Halftone](applications/mockup-studio-pro/screenshots/feature-halftone.jpg) | ![Send to 3D colour knockout](applications/mockup-studio-pro/screenshots/feature-send-to-3d-knockout.jpg) |
+
+### Videos
+
+| 🎬 Halftone *(new in 1.1.0)* · 0:28 | 🎬 AI Reconstruction tutorial · 2:47 |
+| --- | --- |
+| [![Watch the Halftone video](applications/mockup-studio-pro/screenshots/video-halftone.jpg)](applications/mockup-studio-pro/videos/halftone.mp4) | [![Watch the AI Reconstruction tutorial](applications/mockup-studio-pro/screenshots/video-ai-reconstruction-tutorial.jpg)](applications/mockup-studio-pro/videos/ai-reconstruction-tutorial.mp4) |
+
+Click a picture to play the video.
 
 **Mockups exported with the app:**
 
@@ -134,7 +140,8 @@ Mockup-Studio-Pro/
 │       ├── version.txt             Current version and build information
 │       ├── SHA256SUMS.txt          Checksums of the released files
 │       ├── assets/icon.png         Application icon
-│       └── screenshots/            Tutorial and feature screenshots
+│       ├── screenshots/            Tutorial and feature screenshots
+│       └── videos/                 Feature and tutorial videos
 ├── docs/
 │   ├── tutorial.md                 Step-by-step tutorial with screenshots
 │   ├── installation-guide.md

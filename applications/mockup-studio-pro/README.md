@@ -146,13 +146,17 @@ After: the back design, extracted as clean, print-ready artwork (69 × 85 cm). T
 
 Place a reconstructed design on any 3D garment and remove its background colours: list several colours (or pick them from the image), set tolerance and edge softness, and clean up leftover specks. Then fix any spot by hand with **Click to remove / restore** and **Brush remove / restore**. Both previews zoom with the mouse wheel.
 
-![Send to 3D mockup with colour knockout](screenshots/feature-send-to-3d-knockout.jpg)
+🎬 **Watch the AI Reconstruction tutorial** (2:47): from a customer's mockup to print files, a 3D mockup and a production export in 10 steps, including Send to 3D mockup.
+
+[![Watch the AI Reconstruction tutorial](screenshots/video-ai-reconstruction-tutorial.jpg)](videos/ai-reconstruction-tutorial.mp4)
 
 ### Halftone *(new in 1.1.0)*
 
 Turn any image layer into halftone dots for screen printing and DTF. Keep the artwork's **original colours** or use **one ink colour**. Size the dots by opacity or darkness, choose the dot shape (round, square, diamond, ellipse or line), and set the dot size in mm (with LPI shown), angle, smallest and largest dot, brightness and contrast. Output a PNG image or an SVG vector. Select an image layer, then click **Halftone** in the inspector.
 
-![Halftone](screenshots/feature-halftone.jpg)
+🎬 **Watch the Halftone video** (0:28):
+
+[![Watch the Halftone video](screenshots/video-halftone.jpg)](videos/halftone.mp4)
 
 ### Export everything in one place
 
