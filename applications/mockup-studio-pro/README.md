@@ -4,10 +4,10 @@
 
 | | |
 | --- | --- |
-| **Current version** | 1.0.0 |
+| **Current version** | 1.1.0 |
 | **Developer** | Raymart Hernandez |
 | **Platform** | Windows, 64-bit (x64) |
-| **Download** | [Release `mockup-studio-pro-v1.0.0`](https://github.com/rxbytecom/Mockup-Studio-Pro/releases/tag/mockup-studio-pro-v1.0.0) |
+| **Download** | [Release `mockup-studio-pro-v1.1.0`](https://github.com/rxbytecom/Mockup-Studio-Pro/releases/tag/mockup-studio-pro-v1.1.0) |
 | **Status** | ✅ Released |
 | **Tutorial** | [Step-by-step tutorial with screenshots](../../docs/tutorial.md) |
 
@@ -30,10 +30,12 @@ Every design is built on flat garment panels measured in real units. The 2D edit
 - Artwork: PNG, JPG, SVG, WEBP, BMP, GIF, PSD and PDF by drag-and-drop, dialog or clipboard. Move, resize, rotate, flip, crop, erase, group, lock, blend, and wrap across side seams.
 - Text with installed and imported fonts (curvature, outline, shadow, spacing), shapes, pen paths, built-in graphics, patterns and effects
 
-**AI and image tools** (all offline except AI redraw)
+**AI and image tools** (offline, except the cloud AI features marked *Cloud*)
 - Remove background (AI subject cut-out, or exact colour keying for logos)
 - Vectorize to SVG, and upscale ×2–×4 (AI enhance or classic resampling)
-- AI Mockup-to-Print: recovers print-ready artwork from customer mockups, photos or screenshots, with selective Restore, Rebuild and AI redraw
+- **Halftone** *(new in 1.1.0)*: turns artwork into print-ready dots, in its original colours or one ink colour, with round, square, diamond, ellipse or line dots, size in mm, angle, and PNG or SVG output
+- AI Mockup-to-Print: finds the garment in a customer's mockup and flattens every part (front, back, sleeves, collar, bands) at print size. Tick the parts you want and **Generate** them with your AI image provider *(Cloud)*, then touch up areas with AI redraw *(Cloud)*, Restore original, Colour or Erase
+- Send to 3D with colour knockout *(improved in 1.1.0)*: remove several colours at once, pick them from the image, and fix any area by hand with click or brush remove and restore
 
 **Look and presentation**
 - 13 procedural fabrics, plus print looks: DTF, DTG, screen, sublimation, vinyl and embroidery simulation
@@ -59,7 +61,7 @@ Every design is built on flat garment panels measured in real units. The 2D edit
 
 ## Feature gallery
 
-All screenshots are from Mockup Studio Pro 1.0.0, using the built-in sample projects.
+Screenshots are from Mockup Studio Pro 1.0.0 and 1.1.0, using the built-in sample projects and the developer's own mockups.
 
 ### Realistic 3D garments
 
@@ -119,17 +121,38 @@ All panels on one sheet with labels, sizes, cut and sewing lines, and registrati
 
 ![Production layout export](screenshots/feature-production-layout.jpg)
 
-### AI Mockup-to-Print reconstruction
+### AI Mockup-to-Print reconstruction *(updated in 1.1.0)*
 
-Turn a customer's mockup or photo back into print-ready artwork. Upload the mockup, and the app finds the garment and extracts the front and back designs at full print size. Then select any area and **Restore**, **Rebuild** or **AI redraw** it, and download the result, convert it to vector, or send it to the 3D mockup.
+Turn a customer's mockup or photo back into print-ready artwork.
 
-**Before:** the customer's front-and-back mockup is uploaded and analysed.
+1. **Add images:** add the mockup. The app finds the garment and flattens every part (front, back, sleeves, collar, bands, neck tape) onto its pattern piece at real size. No AI credits are used in this step.
+2. **Generate with AI** *(Cloud)*: tick the parts you want under **Designs**, choose your AI image provider and model (default: Magnific Nano Banana Pro), and click **Generate N selected**. Each part uses one AI image, and each result is added as a new design under its part.
+3. **Touch up:** select an area with the Brush, Freehand or Rectangle tool, then use **AI redraw** *(Cloud)*, **Restore original**, **Colour** or **Erase**. Undo, Redo and **Reset reconstruction** are always available.
+4. **Use the design:** download it, convert it to vector, or send it to the 3D mockup.
+
+> The *Cloud* features need an account with an AI image provider (set it up under **Set up AI providers…**), and they use that provider's credits. Everything else runs offline.
+
+![AI Reconstruction: parts found and flattened, ready to generate](screenshots/feature-ai-generate-parts.jpg)
+
+**Example result.** Before: the customer's front-and-back mockup is uploaded and analysed.
 
 ![Before: customer mockup being analysed](screenshots/feature-ai-reconstruction-before.jpg)
 
-**After:** the back design, extracted as clean, print-ready artwork (69 × 85 cm).
+After: the back design, extracted as clean, print-ready artwork (69 × 85 cm). This screenshot is from version 1.0.0.
 
 ![After: print-ready design extracted](screenshots/feature-ai-reconstruction-after.jpg)
+
+### Send to 3D with colour knockout *(improved in 1.1.0)*
+
+Place a reconstructed design on any 3D garment and remove its background colours: list several colours (or pick them from the image), set tolerance and edge softness, and clean up leftover specks. Then fix any spot by hand with **Click to remove / restore** and **Brush remove / restore**. Both previews zoom with the mouse wheel.
+
+![Send to 3D mockup with colour knockout](screenshots/feature-send-to-3d-knockout.jpg)
+
+### Halftone *(new in 1.1.0)*
+
+Turn any image layer into halftone dots for screen printing and DTF. Keep the artwork's **original colours** or use **one ink colour**. Size the dots by opacity or darkness, choose the dot shape (round, square, diamond, ellipse or line), and set the dot size in mm (with LPI shown), angle, smallest and largest dot, brightness and contrast. Output a PNG image or an SVG vector. Select an image layer, then click **Halftone** in the inspector.
+
+![Halftone](screenshots/feature-halftone.jpg)
 
 ### Export everything in one place
 
@@ -155,7 +178,7 @@ To activate, open **Help → Licence and activation…** and follow the steps. P
 | Architecture | x64 only |
 | Disk space | About 700 MB installed (installer download 325 MiB) |
 | Graphics | Tested on an NVIDIA GPU. A GPU with WebGPU or WebGL support is recommended for 3D, catalog render and AI features. Low-end graphics hardware has not been tested. |
-| Internet | Not required. Only the optional AI redraw uses an online image provider. |
+| Internet | Not required. Only the optional cloud AI features (Generate with AI and AI redraw in AI Reconstruction) use an online image provider. |
 | Input | Mouse and keyboard. Touchscreens have not been tested. |
 | Language | English |
 
@@ -171,7 +194,7 @@ To activate, open **Help → Licence and activation…** and follow the steps. P
 
 ### Installer (recommended)
 
-1. Download `MockupStudioPro-Setup-1.0.0.exe` from the [release](https://github.com/rxbytecom/Mockup-Studio-Pro/releases/tag/mockup-studio-pro-v1.0.0).
+1. Download `MockupStudioPro-Setup-1.1.0.exe` from the [release](https://github.com/rxbytecom/Mockup-Studio-Pro/releases/tag/mockup-studio-pro-v1.1.0).
 2. Optional: check its SHA-256 checksum against [SHA256SUMS.txt](SHA256SUMS.txt).
 3. Run it. If SmartScreen appears, select **More info → Run anyway** (the build is not code-signed).
 4. Choose the installation folder and finish the wizard.
@@ -180,7 +203,7 @@ The installer creates desktop and Start menu shortcuts, registers `.msp3d` proje
 
 ### Portable
 
-1. Download `MockupStudioPro-Portable-1.0.0.exe`.
+1. Download `MockupStudioPro-Portable-1.1.0.exe`.
 2. Put it in a folder you can write to (for example on a USB drive) and run it.
 
 The portable build keeps its settings in a `MockupStudioPro-Data` folder beside the `.exe`.
@@ -188,7 +211,7 @@ The portable build keeps its settings in a `MockupStudioPro-Data` folder beside 
 ## How to launch the application
 
 - **Installer build:** Start menu → **Mockup Studio Pro**, or the desktop shortcut, or double-click any `.msp3d` project file.
-- **Portable build:** double-click `MockupStudioPro-Portable-1.0.0.exe`.
+- **Portable build:** double-click `MockupStudioPro-Portable-1.1.0.exe`.
 
 ### Quick start
 
@@ -208,7 +231,7 @@ None to install separately. The Electron/Chromium runtime, the AI models, the OC
 ## Configuration
 
 No configuration files need editing. Settings are changed inside the app (theme, shortcuts, presets, colour profiles). Optional:
-- **AI redraw** needs your own image-provider settings, entered in the app.
+- **Generate with AI** and **AI redraw** need your own AI image-provider account, set up in the app (**Set up AI providers…**).
 - **Printer ICC profile:** load your printer's profile in the colour-management options for colour-critical CMYK work.
 
 ## Troubleshooting
@@ -234,6 +257,19 @@ More: [docs/troubleshooting.md](../../docs/troubleshooting.md)
 - No automatic updates. The interface is in English only.
 
 ## Changelog
+
+### 1.1.0 (2026-12-05)
+
+**New**
+- **Halftone tool:** original colours or one ink colour, five dot shapes, dot size in mm, angle, PNG or SVG output.
+
+**Improved**
+- **AI Mockup-to-Print:** adding a mockup finds the garment and flattens every part without using AI. You choose which parts to **Generate** with your AI image provider, and each result is added as its own design. The touch-up tools are now AI redraw, Restore original, Colour and Erase, with Undo, Redo and Reset reconstruction. A progress window with **Cancel** shows each step.
+- **Better extraction:** close-up insets beside the garment are ignored, and fold and shading removal is improved.
+- **Send to 3D colour knockout:** remove several colours at once, pick colours from the image, remove soft blends between them, and remove or restore areas by hand. The previews zoom and pan.
+
+**Fixed**
+- The AI upscaler no longer runs out of memory on large images.
 
 ### 1.0.0 (2026-12-03)
 

@@ -33,17 +33,24 @@ The repository holds no source code. Detailed documentation for the application 
 
 | Application | Description | Latest version | Status | Download |
 | --- | --- | --- | --- | --- |
-| **[Mockup Studio Pro](applications/mockup-studio-pro/)** | 2D and 3D apparel mockup and garment design studio for Windows, fully offline | **1.0.0** | ✅ Released | [Release `mockup-studio-pro-v1.0.0`](https://github.com/rxbytecom/Mockup-Studio-Pro/releases/tag/mockup-studio-pro-v1.0.0) |
+| **[Mockup Studio Pro](applications/mockup-studio-pro/)** | 2D and 3D apparel mockup and garment design studio for Windows, fully offline | **1.1.0** | ✅ Released | [Release `mockup-studio-pro-v1.1.0`](https://github.com/rxbytecom/Mockup-Studio-Pro/releases/tag/mockup-studio-pro-v1.1.0) |
 
-### Mockup Studio Pro, version 1.0.0
+### Mockup Studio Pro, version 1.1.0
 
 Design apparel in 2D and 3D: choose a garment, drop in artwork, customise it, inspect it in 3D, and export mockup images or flat, print-ready production files.
+
+**What's new in 1.1.0**
+
+- 🆕 **Halftone tool:** print-ready dots in the original colours or one ink, as PNG or SVG
+- ✨ **AI Mockup-to-Print:** every garment part is found and flattened automatically, then you choose which parts to generate with your AI provider
+- ✨ **Send to 3D colour knockout:** remove several colours at once, and fix any area by hand
 
 **Main features**
 
 - 23 garment templates, custom garments, and patch, flap and pen pockets
 - Artwork import (PNG, JPG, SVG, WEBP, BMP, GIF, PSD, PDF), text, shapes, patterns and effects
-- AI tools that run offline: background removal, upscaling, vectorising, and AI Mockup-to-Print reconstruction
+- Offline AI tools: background removal, upscaling and vectorising, plus a halftone tool
+- AI Mockup-to-Print: turns customer mockups into print-ready artwork (optional cloud AI generation)
 - 13 procedural fabrics, print looks (DTF, DTG, screen, sublimation, vinyl, embroidery), washes and fabric gradients
 - 3D preview modes, presentations, path-traced catalog renders, photo mockups and 360° MP4 video
 - Print-ready export (PNG, TIFF, PDF, SVG, PSD, DXF) at exact physical sizes, with ICC CMYK colour management
@@ -58,6 +65,8 @@ Design apparel in 2D and 3D: choose a garment, drop in artwork, customise it, in
 | ![Sublimation jersey](applications/mockup-studio-pro/screenshots/feature-sublimation.jpg) | ![Print-ready export](applications/mockup-studio-pro/screenshots/tutorial-10-print-export.jpg) |
 | **AI Mockup-to-Print** | **Production layout** |
 | ![AI reconstruction](applications/mockup-studio-pro/screenshots/feature-ai-reconstruction.jpg) | ![Production layout](applications/mockup-studio-pro/screenshots/feature-production-layout.jpg) |
+| **Halftone** *(new)* | **Send to 3D colour knockout** *(improved)* |
+| ![Halftone](applications/mockup-studio-pro/screenshots/feature-halftone.jpg) | ![Send to 3D colour knockout](applications/mockup-studio-pro/screenshots/feature-send-to-3d-knockout.jpg) |
 
 **Mockups exported with the app:**
 
@@ -71,8 +80,8 @@ New to Mockup Studio Pro? Follow the **[step-by-step tutorial](docs/tutorial.md)
 
 | Download | File | Size |
 | --- | --- | --- |
-| Installer (recommended) | `MockupStudioPro-Setup-1.0.0.exe` | 325 MiB |
-| Portable (no installation) | `MockupStudioPro-Portable-1.0.0.exe` | 311 MiB |
+| Installer (recommended) | `MockupStudioPro-Setup-1.1.0.exe` | 325 MiB |
+| Portable (no installation) | `MockupStudioPro-Portable-1.1.0.exe` | 311 MiB |
 
 Full details: [applications/mockup-studio-pro/README.md](applications/mockup-studio-pro/README.md)
 

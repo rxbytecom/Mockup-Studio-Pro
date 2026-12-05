@@ -6,7 +6,7 @@ An overview of the applications in this repository, and of how new applications 
 
 | Application | Folder | Latest version | Release tag |
 | --- | --- | --- | --- |
-| Mockup Studio Pro | [`applications/mockup-studio-pro`](../applications/mockup-studio-pro/) | 1.0.0 | `mockup-studio-pro-v1.0.0` |
+| Mockup Studio Pro | [`applications/mockup-studio-pro`](../applications/mockup-studio-pro/) | 1.1.0 | `mockup-studio-pro-v1.1.0` |
 
 ### Mockup Studio Pro
 

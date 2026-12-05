@@ -7,6 +7,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). App
 
 Nothing yet.
 
+## 2026-12-05
+
+### Added
+- **Mockup Studio Pro 1.1.0** release (`mockup-studio-pro-v1.1.0`): Halftone tool, reworked AI Mockup-to-Print, improved Send to 3D colour knockout. See [release notes](releases/release-notes.md).
+- Screenshots of the Halftone tool, the new AI Reconstruction flow and the Send to 3D knockout.
+
+### Changed
+- Documentation, version information and checksums updated to 1.1.0. Release 1.0.0 stays available.
+
 ## 2026-12-03
 
 ### Added (documentation)

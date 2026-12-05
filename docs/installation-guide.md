@@ -24,7 +24,7 @@ GitHub also lists *Source code (zip)* and *Source code (tar.gz)* on every releas
 Every release lists SHA-256 checksums, and each application folder has a `SHA256SUMS.txt`. In PowerShell:
 
 ```powershell
-Get-FileHash .\MockupStudioPro-Setup-1.0.0.exe -Algorithm SHA256
+Get-FileHash .\MockupStudioPro-Setup-1.1.0.exe -Algorithm SHA256
 ```
 
 The `Hash` value must match the published checksum exactly (letter case doesn't matter). If it doesn't match, delete the file and download it again.

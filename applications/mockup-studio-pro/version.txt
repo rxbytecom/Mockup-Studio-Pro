@@ -1,14 +1,16 @@
 Application:    Mockup Studio Pro
-Version:        1.0.0
-Release tag:    mockup-studio-pro-v1.0.0
-Build date:     2026-12-03
+Version:        1.1.0
+Release tag:    mockup-studio-pro-v1.1.0
+Build date:     2026-12-05
 Publisher:      Raymart Hernandez
 Platform:       Windows x64
 Code signing:   Not signed
 
 Release files:
-  MockupStudioPro-Setup-1.0.0.exe      340,654,713 bytes   NSIS installer
-  MockupStudioPro-Portable-1.0.0.exe   325,620,029 bytes   Portable executable
+  MockupStudioPro-Setup-1.1.0.exe      340,668,238 bytes   NSIS installer
+  MockupStudioPro-Portable-1.1.0.exe   325,631,785 bytes   Portable executable
 
-Version source: Windows file version resources of the release files (ProductVersion 1.0.0).
+Version source: Windows file version resources of the release files (ProductVersion 1.1.0).
 Checksums:      see SHA256SUMS.txt
+
+Previous version: 1.0.0 (2026-12-03), release tag mockup-studio-pro-v1.0.0
